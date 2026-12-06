@@ -74,3 +74,4 @@
 - [2026-10-13_BellRedelmeier2001_weekend-admission-mortality](2026-10-13_BellRedelmeier2001_weekend-admission-mortality.md)
 - [2026-11-10_Oka2025_area-ses-hpv-vaccination](2026-11-10_Oka2025_area-ses-hpv-vaccination.md)
 - [2026-11-17_Pierce2021_bruising-abuse-decision-rule](2026-11-17_Pierce2021_bruising-abuse-decision-rule.md)
+- [2026-11-21_DeMichele2021_palbociclib-letrozole-real-world](2026-11-21_DeMichele2021_palbociclib-letrozole-real-world.md)
